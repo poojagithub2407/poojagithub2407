@@ -1,83 +1,248 @@
 
-<h1 align="center">Hi 👋, I'm Pooja Dayal</h1>
+<!-- ================= PROFILE VIEWS ================= -->
 
-<h3 align="center">
-  MERN Stack Developer | React.js | JavaScript | TypeScript | Exploring Generative AI
-</h3>
+<div align="left">
+  <img src="https://komarev.com/ghpvc/?username=poojagithub2407&label=PROFILE+VIEWS&color=8B5CF6&style=flat-square" alt="Profile views" />
+</div>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=poojagithub2407&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
-</p>
+<!-- ================= HERO SECTION ================= -->
 
-## 👩‍💻 About Me
+<div align="center">
 
-- 💻 MERN Stack Developer with apprenticeship experience at Synechron Technologies.
-- ⚛️ Skilled in building responsive web applications using React.js and JavaScript.
-- 🚀 Working on full-stack projects using Node.js, Express.js and MongoDB.
-- 🤖 Exploring Generative AI, LLM fundamentals and AI-powered application development.
-- 🛠️ Interested in building practical applications by combining Full Stack Development and AI.
-- 📚 Continuously learning new technologies and improving my development skills.
-- 🎯 Open to opportunities in React.js, MERN Stack and AI Application Development.
+<img
+  src="https://github.com/user-attachments/assets/4d82c64f-710b-459b-9d41-a6dda4c137b8"
+  width="100"
+  height="100"
+  alt="Pooja Dayal"
+/>
 
-## 🧑‍💻 Technical Skills
+# 👋 Hey, I'm Pooja Dayal
 
-**Frontend Development**
-- React.js, JavaScript (ES6+), TypeScript
-- HTML5, CSS3, Tailwind CSS, Bootstrap
-- React Hooks, React Router, Context API, Redux Toolkit
+### 💻 MERN Stack Developer | React.js | JavaScript | TypeScript
 
-**Backend Development**
-- Node.js, Express.js
-- REST APIs, CRUD Operations
-- JWT Authentication
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=8B5CF6&center=true&vCenter=true&width=650&lines=Building+Modern+Web+Applications;Exploring+Generative+AI+%26+LLMs;Turning+Ideas+Into+Projects;Always+Learning+Something+New!" alt="Typing SVG" />
 
-**Database**
-- MongoDB, Mongoose, MySQL
+</div>
 
-**Tools & Technologies**
-- Git, GitHub, VS Code, Postman, Axios
+---
 
-**AI & Modern Development Tools**
-- Generative AI Fundamentals
-- Prompt Engineering
-- GitHub Copilot, Cursor AI
-- ChatGPT, Claude
-- Exploring LLM Integration and AI Agents
+<!-- ================= ABOUT ME ================= -->
 
-## 🚀 Featured Projects
+## 🚀 About Me
 
-- **Resource Management System** – Employee management, search, filters and dashboard functionality.
-- **Employee Onboarding Tool** – Digital onboarding forms, document verification and HR dashboard.
-- **Employee Leave Management System** – Full-stack application using React.js, Node.js, Express.js and MongoDB.
+```javascript
+const pooja = {
+  role: "MERN Stack Developer",
+  experience: "1 Year Apprenticeship",
+  company: "Synechron Technologies",
+  location: "Nashik, India",
 
-## 🤖 AI Learning Journey
+  interests: [
+    "Frontend Development",
+    "Full Stack Development",
+    "Generative AI",
+    "AI-Powered Applications"
+  ],
 
-Currently exploring Generative AI and AI application development, with an interest in:
-- Large Language Models (LLMs)
-- Prompt Engineering
-- LLM API Integration
-- AI Agents and Automation
+  currentlyLearning: [
+    "Node.js & Express.js",
+    "LLM Fundamentals",
+    "AI Agents",
+    "RAG"
+  ],
 
-## 🤝 Connect With Me
+  goal: "Build useful applications with modern technologies"
+};
+```
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/pooja-dayal-4a7044227/" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40"/>
-  </a>
-</p>
+- 💡 Interested in building responsive and user-friendly web applications.
+- ⚡ Hands-on experience with React.js and REST API integration.
+- 🌱 Exploring Generative AI and AI-powered application development.
+- 🎯 Open to React.js Developer and MERN Stack Developer opportunities.
 
-📧 **Email:** poojaadayal@gmail.com
+---
 
-## 📊 GitHub Statistics
+<!-- ================= TECH STACK ================= -->
+
+## 🛠️ My Tech Stack
+
+### 🎨 Frontend
 
 <p>
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=poojagithub2407&show_icons=true&locale=en" alt="GitHub Stats" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,redux,bootstrap,tailwind" />
 </p>
 
-<p>
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=poojagithub2407&show_icons=true&locale=en&layout=compact" alt="Top Languages" />
-</p>
+### ⚙️ Backend
 
 <p>
-  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=poojagithub2407" alt="GitHub Streak" />
+<img src="https://skillicons.dev/icons?i=nodejs,express" />
 </p>
+
+### 🗄️ Database
+
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql" />
+</p>
+
+### 🔧 Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+</p>
+
+### 🤖 AI & Modern Development
+
+<p>
+<img src="https://img.shields.io/badge/Generative_AI-8B5CF6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LLM_Fundamentals-0EA5E9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Prompt_Engineering-EC4899?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/GitHub_Copilot-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai"/>
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge"/>
+</p>
+
+---
+
+<!-- ================= PROJECTS ================= -->
+
+## 💼 Featured Projects
+
+<table>
+<tr>
+<td width="50%">
+
+### 👥 Resource Management System
+
+A web application for managing employee resources and availability.
+
+**Features**
+- Employee dashboard
+- Search and filter resources
+- Skills and experience management
+- Sorting and pagination
+- REST API integration
+
+**Tech Stack:** React.js, JavaScript, Bootstrap, Axios
+
+</td>
+<td width="50%">
+
+### 📋 Employee Onboarding Tool
+
+A digital onboarding application to simplify the employee joining process.
+
+**Features**
+- Step-by-step onboarding forms
+- Form validation
+- Document upload and verification
+- Onboarding status tracking
+- HR dashboard
+
+**Tech Stack:** React.js, JavaScript, Bootstrap, REST APIs
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+### 🏢 Employee Leave Management
+
+A full-stack application for managing employee leave requests.
+
+**Features**
+- Employee and manager access
+- Leave application
+- Leave approval workflow
+- Leave status tracking
+
+**Tech Stack:** React.js, Node.js, Express.js, MongoDB
+
+</td>
+<td width="50%">
+
+### 🤖 SmartSupport — Coming Soon
+
+An AI-powered customer support SaaS project under development.
+
+**Planned Features**
+- Multi-company support
+- Ticket management
+- AI-generated responses
+- Intelligent ticket categorization
+- AI-powered support automation
+
+**Planned Stack:** MERN, LLM APIs, AI Agents
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ================= AI JOURNEY ================= -->
+
+## 🧠 My AI Learning Journey
+
+I'm exploring how Generative AI can be integrated into modern web applications.
+
+```text
+Generative AI
+      │
+      ├── LLM Fundamentals
+      ├── Prompt Engineering
+      ├── LLM API Integration
+      ├── Retrieval Augmented Generation (RAG)
+      └── AI Agents & Automation
+```
+
+My goal is to combine my full-stack development skills with AI to build smarter applications.
+
+---
+
+<!-- ================= GITHUB STATS ================= -->
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=poojagithub2407&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=poojagithub2407&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=poojagithub2407&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+<!-- ================= CONNECT ================= -->
+
+## 🌐 Let's Connect
+
+<div align="center">
+
+💬 I'm always interested in learning, collaborating and building meaningful projects.
+
+<a href="https://www.linkedin.com/in/pooja-dayal-4a7044227/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://github.com/poojagithub2407">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="mailto:poojaadayal@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+### ✨ Code. Create. Learn. Repeat.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" />
+
+</div>
