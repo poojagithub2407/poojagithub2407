@@ -9,13 +9,6 @@
 
 <div align="center">
 
-<img
-  src="https://github.com/user-attachments/assets/4d82c64f-710b-459b-9d41-a6dda4c137b8"
-  width="100"
-  height="100"
-  alt="Pooja Dayal"
-/>
-
 # 👋 Hey, I'm Pooja Dayal
 
 ### 💻 MERN Stack Developer | React.js | JavaScript | TypeScript
